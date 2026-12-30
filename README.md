@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm a master's student in Computer Science at UIUC.
+I'm an AI infra engineer at WeRide.
 
 - 🌱 I’m always learning.
 - 💬 I'm interested in learning natural languages.
